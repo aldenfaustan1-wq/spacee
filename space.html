@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">✦ SPACE EXPLORER</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#explore">Explore</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <p class="subtitle">WELCOME TO THE UNIVERSE</p>
+      <h1>Explore The<br><span>Solar System</span></h1>
+      <p class="description">
+        Temukan keindahan tata surya kita.
+        Jelajahi planet-planet dan pelajari
+        fakta-fakta menakjubkan tentang alam semesta.
+      </p>
+      <a href="#explore" class="explore-btn">
+        START EXPLORING →
+      </a>
+    </section>
+
+    <section class="explore-section" id="explore">
+      <div class="section-heading">
+        <p class="subtitle">THE COSMIC WORLD</p>
+        <h2>Solar System</h2>
+        <p>Select a planet to discover more.</p>
+      </div>
+
+      <div class="solar-container">
+        <div class="sun"></div>
+
+        <div class="orbit orbit-1">
+          <button class="planet merkurius" data-planet="merkurius" aria-label="Merkurius"></button>
+        </div>
+
+        <div class="orbit orbit-2">
+          <button class="planet venus" data-planet="venus" aria-label="Venus"></button>
+        </div>
+
+        <div class="orbit orbit-3">
+          <button class="planet bumi" data-planet="Bumi" aria-label="Bumi"></button>
+        </div>
+
+        <div class="orbit orbit-4">
+          <button class="planet mars" data-planet="mars" aria-label="Mars"></button>
+        </div>
+
+        <div class="orbit orbit-5">
+          <button class="planet jupiter" data-planet="jupiter" aria-label="Jupiter"></button>
+        </div>
+
+        <div class="orbit orbit-6">
+          <button class="planet saturn" data-planet="saturn" aria-label="Saturn"></button>
+        </div>
+
+        <div class="orbit orbit-7">
+          <button class="planet uranus" data-planet="uranus" aria-label="Uranus"></button>
+        </div>
+
+        <div class="orbit orbit-8">
+          <button class="planet neptune" data-planet="neptune" aria-label="Neptune"></button>
+        </div>
+      </div>
+
+      <div class="planet-list">
+        <button data-planet="mercury">Merkurius</button>
+        <button data-planet="venus">Venus</button>
+        <button data-planet="bumi">Bumi</button>
+        <button data-planet="mars">Mars</button>
+        <button data-planet="jupiter">Jupiter</button>
+        <button data-planet="saturn">Saturn</button>
+        <button data-planet="uranus">Uranus</button>
+        <button data-planet="neptune">Neptune</button>
+      </div>
+
+      <article class="info-card" id="planet-info">
+        <div class="planet-icon" id="planet-icon">🌍</div>
+        <div class="planet-info-content">
+          <p class="subtitle">PLANET INFORMATION</p>
+          <h2 id="planet-name">Bumi</h2>
+          <p id="planet-description">
+            Bumi adalah planet tempat tinggal kita dan satu-satunya
+            dunia yang diketahui mendukung kehidupan.
+          </p>
+
+          <div class="stats">
+            <div>
+              <small>DIAMETER</small>
+              <strong id="diameter">12,742 km</strong>
+            </div>
+            <div>
+              <small>DAY LENGTH</small>
+              <strong id="hari">24 hours</strong>
+            </div>
+            <div>
+              <small>MOONS</small>
+              <strong id="bulan">1</strong>
+            </div>
+            <div>
+              <small>AVERAGE TEMP.</small>
+              <strong id="temperature">15°C</strong>
+            </div>
+          </div>
+
+          <div class="fact">
+            <strong>✨ DID YOU KNOW?</strong>
+            <p id="planet-fact">
+              Sekitar 71% permukaan Bumi tertutup oleh air.
+            </p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="about" id="about">
+      <p class="subtitle">BEYOND OUR WORLD</p>
+      <h2>The Universe Is Waiting</h2>
+      <p>
+        Masih banyak hal yang bisa ditemukan.
+        Teruslah bereksplorasi, teruslah belajar, dan tetaplah memiliki rasa ingin tahu.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>✦ SPACE EXPLORER © 2026</p>
+    <p>By alden.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

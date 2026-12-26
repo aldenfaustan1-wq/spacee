@@ -1,0 +1,384 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.html {
+  scroll-behavior: smooth;
+}
+
+.body {
+  background: #050816;
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 7%;
+  background: rgba(5, 8, 22, 0.9);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(12px);
+}
+
+.logo {
+  color: #75d8ff;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.nav {
+  display: flex;
+  gap: 22px;
+}
+
+.nav a {
+  color: #bbbfd2;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.nav a:hover {
+  color: #75d8ff;
+}
+
+.hero {
+  min-height: 480px;
+  padding: 100px 8%;
+  background:
+    radial-gradient(circle at 80% 40%,
+    #252b65 0%, transparent 35%),
+    linear-gradient(120deg, #050816, #101638);
+}
+
+.subtitle {
+  color: #69d7ff;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 9vw, 75px);
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #76d9ff;
+}
+
+.description {
+  color: #b7bfd5;
+  line-height: 1.8;
+  max-width: 420px;
+  font-size: 14px;
+}
+
+.explore-btn {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 14px 22px;
+  border-radius: 30px;
+  background: #54c9f5;
+  color: #06101e;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.explore-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 25px #54c9f5;
+}
+
+.explore-section {
+  padding: 80px 5%;
+  text-align: center;
+  overflow: hidden;
+}
+
+.section-heading h2,
+.about h2 {
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+.section-heading > p:last-child {
+  color: #9ca6c0;
+  font-size: 13px;
+}
+
+.solar-container {
+  width: 100%;
+  max-width: 650px;
+  aspect-ratio: 1;
+  margin: 55px auto;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sun {
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  background: #ffbd4a;
+  border-radius: 50%;
+  box-shadow:
+    0 0 20px #ffbd4a,
+    0 0 55px #ff8c32,
+    0 0 90px #ff8c32;
+  z-index: 5;
+}
+
+.orbit {
+  position: absolute;
+  border: 1px solid rgba(143, 178, 255, 0.2);
+  border-radius: 50%;
+  animation: orbit-spin linear infinite;
+}
+
+.orbit-1 { width: 13%; height: 13%; animation-duration: 5s; }
+.orbit-2 { width: 23%; height: 23%; animation-duration: 8s; }
+.orbit-3 { width: 34%; height: 34%; animation-duration: 12s; }
+.orbit-4 { width: 45%; height: 45%; animation-duration: 16s; }
+.orbit-5 { width: 59%; height: 59%; animation-duration: 23s; }
+.orbit-6 { width: 72%; height: 72%; animation-duration: 29s; }
+.orbit-7 { width: 85%; height: 85%; animation-duration: 36s; }
+.orbit-8 { width: 98%; height: 98%; animation-duration: 44s; }
+
+@keyframes orbit-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.planet {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translate(-50%, -50%);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.planet:hover {
+  filter: brightness(1.5);
+  box-shadow: 0 0 18px white;
+}
+
+.merkurius { width: 7px; height: 7px; background: #aaa; }
+.venus { width: 11px; height: 11px; background: #d9a66c; }
+.bumi { width: 13px; height: 13px; background: #36a5ff; }
+.mars { width: 10px; height: 10px; background: #e86b45; }
+.jupiter { width: 28px; height: 28px; background: #d9ad80; }
+.saturn { width: 23px; height: 23px; background: #dfc18c; }
+.uranus { width: 18px; height: 18px; background: #83e3e9; }
+.neptune { width: 17px; height: 17px; background: #416bff; }
+
+.planet-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 35px;
+}
+
+.planet-list button {
+  padding: 10px 16px;
+  border: 1px solid #303c60;
+  border-radius: 20px;
+  background: #111a36;
+  color: white;
+  cursor: pointer;
+}
+
+.planet-list button:hover,
+.planet-list button.active {
+  background: #4abbe8;
+  color: #06101e;
+}
+
+.info-card {
+  max-width: 700px;
+  margin: auto;
+  padding: 30px;
+  border: 1px solid #27385f;
+  background: linear-gradient(135deg, #111a36, #0b1025);
+  border-radius: 20px;
+  text-align: left;
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+}
+
+.planet-icon {
+  font-size: 65px;
+  min-width: 75px;
+  text-align: center;
+}
+
+.planet-info-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.info-card h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+#planet-description {
+  color: #b7bfd5;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin: 25px 0;
+}
+
+.stats div {
+  padding: 14px;
+  background: #192443;
+  border-radius: 10px;
+}
+
+.stats small {
+  display: block;
+  color: #76d9ff;
+  font-size: 10px;
+  margin-bottom: 8px;
+}
+
+.stats strong {
+  font-size: 13px;
+}
+
+.fact {
+  border-left: 3px solid #65d5ff;
+  padding: 12px;
+  background: rgba(74, 187, 232, 0.08);
+}
+
+.fact strong {
+  color: #72d6ff;
+  font-size: 12px;
+}
+
+.fact p {
+  color: #b7bfd5;
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.about {
+  text-align: center;
+  padding: 85px 8%;
+  background: radial-gradient(circle, #18214a, #050816 70%);
+}
+
+.about p:last-child {
+  color: #abb5cc;
+  line-height: 1.8;
+  max-width: 420px;
+  margin: 15px auto 0;
+  font-size: 14px;
+}
+
+.footer {
+  padding: 25px;
+  text-align: center;
+  border-top: 1px solid #202c4c;
+  color: #8490ad;
+  font-size: 11px;
+  line-height: 2;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 18px 5%;
+  }
+
+  .logo {
+    font-size: 12px;
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 11px;
+  }
+
+  .hero {
+    padding: 85px 7%;
+    min-height: 430px;
+  }
+
+  .explore-section {
+    padding: 65px 4%;
+  }
+
+  .solar-container {
+    width: 100%;
+    margin: 40px auto;
+  }
+
+  .info-card {
+    padding: 20px 15px;
+    gap: 10px;
+  }
+
+  .planet-icon {
+    font-size: 40px;
+    min-width: 45px;
+  }
+
+  .info-card h2 {
+    font-size: 25px;
+  }
+
+  .stats {
+    gap: 10px;
+  }
+
+  .stats div {
+    padding: 11px;
+  }
+}
+
+@media (max-width: 360px) {
+  nav {
+    gap: 8px;
+  }
+
+  .logo {
+    font-size: 10px;
+  }
+
+  .info-card {
+    display: block;
+  }
+
+  .planet-icon {
+    text-align: left;
+    margin-bottom: 15px;
+  }
+}
+
